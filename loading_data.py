@@ -1,7 +1,7 @@
 import h5py
 from pathlib import Path
 
-path = Path("C:/Users/adifranc/OneDrive - UAB - The University of Alabama at Birmingham/Finger, Adam's files - DBS_ML_FinalProject")
+path = Path("C:/Users/Hanna/Downloads")
 patient = Path("ug3008.mat")
 
 data = h5py.File(path / patient)
@@ -18,3 +18,4 @@ def file_opener(path, patient):
     patient_data = h5py.File(path / patient)
 
     return patient_data
+
